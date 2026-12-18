@@ -1,4 +1,4 @@
-# 小石 · AI Builder in Taiwan
+# LittleStone · AI Builder in Taiwan
 
 I maintain equipment in Taichung, Taiwan. When a machine’s power light is on, I still check whether it’s doing its job. I use the same habit when building automation tools with Codex.
 
